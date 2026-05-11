@@ -6,7 +6,6 @@ import {
   FaClipboardList,
   FaPlusCircle,
   FaChartBar,
-  FaCog,
 } from 'react-icons/fa';
 
 const Sidebar = () => {

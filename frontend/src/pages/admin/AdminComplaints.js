@@ -276,7 +276,7 @@ import React, { useState, useEffect } from 'react';
 import { Link } from 'react-router-dom';
 import api from '../../utils/api';
 import { toast } from 'react-toastify';
-import { FaEye, FaTrash, FaSearch } from 'react-icons/fa';
+import { FaEye, FaTrash } from 'react-icons/fa';
 
 const AdminComplaints = () => {
   const [complaints, setComplaints] = useState([]);
